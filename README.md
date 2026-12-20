@@ -16,8 +16,8 @@
 
 | 平台 | 当前版本 | 大小 | 安装包 |
 | --- | --- | --- | --- |
-| Windows 10 / 11（64 位） | v1.1.15 | 47.6 MB | [下载 Windows 版](https://github.com/Green798/xuhuohua/releases/latest/download/DouyinSpark_Setup_v1.1.15.exe) |
-| Android 8.0+ | v1.8.7 | 260 KB | [下载 Android 版](https://github.com/Green798/xuhuohua/releases/latest/download/spark-1.8.7.apk) |
+| Windows 10 / 11（64 位） | v1.1.16 | 47.6 MB | [下载 Windows 版](https://github.com/Green798/xuhuohua/releases/latest/download/DouyinSpark_Setup_v1.1.16.exe) |
+| Android 8.0+ | v1.8.8 | 267 KB | [下载 Android 版](https://github.com/Green798/xuhuohua/releases/latest/download/spark-1.8.8.apk) |
 
 也可以直接打开官网下载：[8.134.108.189](http://8.134.108.189)
 
