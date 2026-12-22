@@ -16,7 +16,7 @@
 
 | 平台 | 当前版本 | 大小 | 安装包 |
 | --- | --- | --- | --- |
-| Windows 10 / 11（64 位） | v1.1.18 | 47.6 MB | [下载 Windows 版](https://github.com/Green798/xuhuohua/releases/latest/download/DouyinSpark_Setup_v1.1.18.exe) |
+| Windows 10 / 11（64 位） | v1.1.19 | 47.6 MB | [下载 Windows 版](https://github.com/Green798/xuhuohua/releases/latest/download/DouyinSpark_Setup_v1.1.19.exe) |
 | Android 8.0+ | v1.8.8 | 267 KB | [下载 Android 版](https://github.com/Green798/xuhuohua/releases/latest/download/spark-1.8.8.apk) |
 
 GitHub 打不开或下载太慢，可以用[国内备用下载](http://8.134.108.189)（同一份安装包，服务器在国内）。
@@ -25,10 +25,10 @@ GitHub 打不开或下载太慢，可以用[国内备用下载](http://8.134.108
 
 | 文件 | SHA-256 |
 | --- | --- |
-| DouyinSpark_Setup_v1.1.18.exe | `4d69a7e8d607994258838df7b5b3d6eaa40c40f888820188f33cf208c37f1985` |
+| DouyinSpark_Setup_v1.1.19.exe | `d5095b25f86ff007897ae57aa6e88e396b6dc7d994f3970b7421f1bdac4777eb` |
 | spark-1.8.8.apk | `6605f7e549558afcd91c379f6c8e0d97a29c02036acb878784a6a3b57a0dcb47` |
 
-Windows 在下载目录打开 PowerShell，运行 `Get-FileHash .\DouyinSpark_Setup_v1.1.18.exe -Algorithm SHA256`，对上了再装。
+Windows 在下载目录打开 PowerShell，运行 `Get-FileHash .\DouyinSpark_Setup_v1.1.19.exe -Algorithm SHA256`，对上了再装。
 
 ## 它能做什么
 
@@ -94,6 +94,7 @@ Windows 版需要电脑开着；Android 版不依赖电脑，锁屏也能跑，�
 
 | 版本 | 更新内容 |
 | --- | --- |
+| PC v1.1.19 / Android v1.8.8 | 修复静默更新后开机自启丢失；会话列表分步滚动拉取更完整，减少拉取 0 个和数量乱跳；更新/拉取失败时提示检查网络或系统代理 |
 | PC v1.1.18 / Android v1.8.8 | 修复 PC 切换页面卡顿、逐块加载和设置页黑屏；好友名单很多时只绘制可见行，更流畅；保留原生文案输入框与 emoji 输入优化 |
 | PC v1.1.16 / Android v1.8.8 | 修复「火花重燃中」会话被误识别、误显示的问题；筛选不会再误筛掉重燃中的好友 |
 | PC v1.1.15 / Android v1.8.7 | 补全账号抖音号、Sec UID 信息，账号明细更完整 |
