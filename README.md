@@ -16,7 +16,7 @@
 
 | 平台 | 当前版本 | 大小 | 安装包 |
 | --- | --- | --- | --- |
-| Windows 10 / 11（64 位） | v1.1.23 | 47.7 MB | [下载 Windows 版](https://github.com/Green798/xuhuohua/releases/latest/download/DouyinSpark_Setup_v1.1.23.exe) |
+| Windows 10 / 11（64 位） | v1.1.24 | 44.8 MB | [下载 Windows 版](https://github.com/Green798/xuhuohua/releases/latest/download/DouyinSpark_Setup_v1.1.24.exe) |
 | Android 8.0+ | v1.9.0 | 271 KB | [下载 Android 版](https://github.com/Green798/xuhuohua/releases/latest/download/spark-1.9.0.apk) |
 
 GitHub 打不开或下载太慢，可以用[国内备用下载](http://8.134.108.189)（同一份安装包，服务器在国内）。
@@ -25,10 +25,10 @@ GitHub 打不开或下载太慢，可以用[国内备用下载](http://8.134.108
 
 | 文件 | SHA-256 |
 | --- | --- |
-| DouyinSpark_Setup_v1.1.23.exe | `cc6f0fc6facf23e537d3f94049c340d643173227348cf03312475780d7742672` |
+| DouyinSpark_Setup_v1.1.24.exe | `ba479c3af3e910bffdf9f4d33eeb91e514f8345221fe35771776676ef0fdea96` |
 | spark-1.9.0.apk | `4676c5f42e524abbff3b15a74a2f06fc9093d9d64887440b8b91ea896112fbb9` |
 
-Windows 在下载目录打开 PowerShell，运行 `Get-FileHash .\DouyinSpark_Setup_v1.1.23.exe -Algorithm SHA256`，对上了再装。
+Windows 在下载目录打开 PowerShell，运行 `Get-FileHash .\DouyinSpark_Setup_v1.1.24.exe -Algorithm SHA256`，对上了再装。
 
 ## 它能做什么
 
@@ -94,6 +94,7 @@ Windows 版需要电脑开着；Android 版不依赖电脑，锁屏也能跑，�
 
 | 版本 | 更新内容 |
 | --- | --- |
+| PC v1.1.24 | 修复同一台电脑同时跑两个续火花、互相抢浏览器配置的问题（修正单实例检测）；配置被占用时明确提示并自动重试，不再回退到不存在的自带 Chromium；补跑与计划任务失败不再误判「今天的账号都跑完了」并退出，留在托盘按原因自动重试（每天最多 3 次） |
 | Android v1.9.0 | 修复「今天已续过」误判（先确认切到了目标会话再判最近一条自己发的是不是今天）和「网络还没连上」误判（系统联网校验没通过时实际请求抖音确认）；修复没打开 App 时后台一整天不重试，失败后 5→10→20→30 分钟自动补试并挂系统闹钟兜底；后台运行记录更完整 |
 | PC v1.1.23 | 修复好友页勾选计数误显示、窗口移动/缩放/最大化/全屏布局错乱；设置页随高度伸展，小窗和高 DPI 下可滚动；适配多显示器与 1366×768 小屏 |
 | PC v1.1.19 / Android v1.8.8 | 修复静默更新后开机自启丢失；会话列表分步滚动拉取更完整，减少拉取 0 个和数量乱跳；更新/拉取失败时提示检查网络或系统代理 |
