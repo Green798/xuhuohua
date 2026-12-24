@@ -16,8 +16,8 @@
 
 | 平台 | 当前版本 | 大小 | 安装包 |
 | --- | --- | --- | --- |
-| Windows 10 / 11（64 位） | v1.1.19 | 47.6 MB | [下载 Windows 版](https://github.com/Green798/xuhuohua/releases/latest/download/DouyinSpark_Setup_v1.1.19.exe) |
-| Android 8.0+ | v1.8.8 | 267 KB | [下载 Android 版](https://github.com/Green798/xuhuohua/releases/latest/download/spark-1.8.8.apk) |
+| Windows 10 / 11（64 位） | v1.1.23 | 47.7 MB | [下载 Windows 版](https://github.com/Green798/xuhuohua/releases/latest/download/DouyinSpark_Setup_v1.1.23.exe) |
+| Android 8.0+ | v1.9.0 | 271 KB | [下载 Android 版](https://github.com/Green798/xuhuohua/releases/latest/download/spark-1.9.0.apk) |
 
 GitHub 打不开或下载太慢，可以用[国内备用下载](http://8.134.108.189)（同一份安装包，服务器在国内）。
 
@@ -25,10 +25,10 @@ GitHub 打不开或下载太慢，可以用[国内备用下载](http://8.134.108
 
 | 文件 | SHA-256 |
 | --- | --- |
-| DouyinSpark_Setup_v1.1.19.exe | `d5095b25f86ff007897ae57aa6e88e396b6dc7d994f3970b7421f1bdac4777eb` |
-| spark-1.8.8.apk | `6605f7e549558afcd91c379f6c8e0d97a29c02036acb878784a6a3b57a0dcb47` |
+| DouyinSpark_Setup_v1.1.23.exe | `cc6f0fc6facf23e537d3f94049c340d643173227348cf03312475780d7742672` |
+| spark-1.9.0.apk | `4676c5f42e524abbff3b15a74a2f06fc9093d9d64887440b8b91ea896112fbb9` |
 
-Windows 在下载目录打开 PowerShell，运行 `Get-FileHash .\DouyinSpark_Setup_v1.1.19.exe -Algorithm SHA256`，对上了再装。
+Windows 在下载目录打开 PowerShell，运行 `Get-FileHash .\DouyinSpark_Setup_v1.1.23.exe -Algorithm SHA256`，对上了再装。
 
 ## 它能做什么
 
@@ -82,7 +82,7 @@ Windows 在下载目录打开 PowerShell，运行 `Get-FileHash .\DouyinSpark_Se
 Windows 版需要电脑开着；Android 版不依赖电脑，锁屏也能跑，前提是把上面那几项权限开好。
 
 **没续上，我怎么知道？**
-完成、未完成、进行中都会发通知。Android 版没成功时会每 15 分钟自动再试一次，每天最多 3 次；续上之后当天就不再跑了。
+完成、未完成、进行中都会发通知。Android 版没成功时会自动再试几次（间隔从 5 分钟逐步拉长到 30 分钟，锁屏也会被闹钟叫醒），每天最多自动试 3 次；续上之后当天就不再跑了。
 
 **会不会发给所有人、会不会刷屏？**
 不会。只处理还带火花、并且今天还没发过的会话；群聊默认跳过；每个好友一天最多一条。
@@ -94,6 +94,8 @@ Windows 版需要电脑开着；Android 版不依赖电脑，锁屏也能跑，�
 
 | 版本 | 更新内容 |
 | --- | --- |
+| Android v1.9.0 | 修复「今天已续过」误判（先确认切到了目标会话再判最近一条自己发的是不是今天）和「网络还没连上」误判（系统联网校验没通过时实际请求抖音确认）；修复没打开 App 时后台一整天不重试，失败后 5→10→20→30 分钟自动补试并挂系统闹钟兜底；后台运行记录更完整 |
+| PC v1.1.23 | 修复好友页勾选计数误显示、窗口移动/缩放/最大化/全屏布局错乱；设置页随高度伸展，小窗和高 DPI 下可滚动；适配多显示器与 1366×768 小屏 |
 | PC v1.1.19 / Android v1.8.8 | 修复静默更新后开机自启丢失；会话列表分步滚动拉取更完整，减少拉取 0 个和数量乱跳；更新/拉取失败时提示检查网络或系统代理 |
 | PC v1.1.18 / Android v1.8.8 | 修复 PC 切换页面卡顿、逐块加载和设置页黑屏；好友名单很多时只绘制可见行，更流畅；保留原生文案输入框与 emoji 输入优化 |
 | PC v1.1.16 / Android v1.8.8 | 修复「火花重燃中」会话被误识别、误显示的问题；筛选不会再误筛掉重燃中的好友 |
