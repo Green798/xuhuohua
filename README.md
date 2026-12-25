@@ -16,8 +16,8 @@
 
 | 平台 | 当前版本 | 大小 | 安装包 |
 | --- | --- | --- | --- |
-| Windows 10 / 11（64 位） | v1.1.24 | 44.8 MB | [下载 Windows 版](https://github.com/Green798/xuhuohua/releases/latest/download/DouyinSpark_Setup_v1.1.24.exe) |
-| Android 8.0+ | v1.9.1 | 271 KB | [下载 Android 版](https://github.com/Green798/xuhuohua/releases/latest/download/spark-1.9.1.apk) |
+| Windows 10 / 11（64 位） | v1.1.25 | 44.8 MB | [下载 Windows 版](https://github.com/Green798/xuhuohua/releases/latest/download/DouyinSpark_Setup_v1.1.25.exe) |
+| Android 8.0+ | v1.9.2 | 274 KB | [下载 Android 版](https://github.com/Green798/xuhuohua/releases/latest/download/spark-1.9.2.apk) |
 
 GitHub 打不开或下载太慢，可以用[国内备用下载](http://8.134.108.189)（同一份安装包，服务器在国内）。
 
@@ -25,10 +25,10 @@ GitHub 打不开或下载太慢，可以用[国内备用下载](http://8.134.108
 
 | 文件 | SHA-256 |
 | --- | --- |
-| DouyinSpark_Setup_v1.1.24.exe | `ba479c3af3e910bffdf9f4d33eeb91e514f8345221fe35771776676ef0fdea96` |
-| spark-1.9.1.apk | `ecb613c293fbd1ec6d5340b7775bbb7d3de4a8221efc2d224b0fa5ea03167b16` |
+| DouyinSpark_Setup_v1.1.25.exe | `794331f81d81636ab8092e3009fd49a1b22c62353e412c5cb14cc72fe042ede9` |
+| spark-1.9.2.apk | `df1aa0a259bf88985079b92e532c4f0e6a7a95c4c127ba0db8c1a8ca2d12e32e` |
 
-Windows 在下载目录打开 PowerShell，运行 `Get-FileHash .\DouyinSpark_Setup_v1.1.24.exe -Algorithm SHA256`，对上了再装。
+Windows 在下载目录打开 PowerShell，运行 `Get-FileHash .\DouyinSpark_Setup_v1.1.25.exe -Algorithm SHA256`，对上了再装。
 
 ## 它能做什么
 
@@ -94,6 +94,8 @@ Windows 版需要电脑开着；Android 版不依赖电脑，锁屏也能跑，�
 
 | 版本 | 更新内容 |
 | --- | --- |
+| PC v1.1.25 | 账号页关闭自动续火花前新增黄色警示确认（说明关闭后果、登录态和配置保留、以后可重新开启）；关闭最后一个启用账号时提示是否退出程序，并默认同时关闭开机自启和每日计划任务；重新开启账号时自动恢复每日计划任务；侧栏新增「退出程序」入口；修复点「保持开启」取消后开关仍显示为关闭的问题 |
+| Android v1.9.2 | 新增「自动续火花」总开关（首页顶部卡片 + 设置页），关闭前弹黄色提醒讲清后果；确认关闭后取消每天定时、补试任务、后台备跑任务和两路闹钟，撤掉常驻通知，正在跑的一轮会立刻叫停；重启手机、开机自启、再次打开 App、覆盖升级都不会自动重新排程，登录态和设置保留；重新打开按原时间恢复且不重复排程；关闭状态下仍可手动「立即续火花」 |
 | PC v1.1.24 | 修复同一台电脑同时跑两个续火花、互相抢浏览器配置的问题（修正单实例检测）；配置被占用时明确提示并自动重试，不再回退到不存在的自带 Chromium；补跑与计划任务失败不再误判「今天的账号都跑完了」并退出，留在托盘按原因自动重试（每天最多 3 次） |
 | Android v1.9.1 | 修复到点任务刚启动就被自己取消、随后误报「网络还没连上（系统显示已联网）」的问题；确认网络时的域名白名单补上抖音图片、视频用的字节跳动 CDN；深度休眠时到点运行和自动补试改用加急作业；弱网下等待联网放宽到最多 60 秒、打开会话等待放宽到 14+12 秒；被系统打断时运行记录单独写明 |
 | Android v1.9.0 | 修复「今天已续过」误判（先确认切到了目标会话再判最近一条自己发的是不是今天）和「网络还没连上」误判（系统联网校验没通过时实际请求抖音确认）；修复没打开 App 时后台一整天不重试，失败后 5→10→20→30 分钟自动补试并挂系统闹钟兜底；后台运行记录更完整 |
